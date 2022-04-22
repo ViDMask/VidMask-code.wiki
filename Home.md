@@ -25,5 +25,4 @@ That is number of classes =2 and the class name as ['mask','nomask'].
 
 
 ### Detectron2( MaskRCNN with resnet101 and FPN):[code](https://github.com/facebookresearch/detectron2.git)
-For further clarification and bigger dataset please email: vidmaskdata@gmail.com
-The results and the paper will be available upon publication. 
+
